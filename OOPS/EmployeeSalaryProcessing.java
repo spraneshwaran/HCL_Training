@@ -15,8 +15,8 @@ public class EmployeeSalaryProcessing{
             double dailyRate=sc.nextDouble();
             emp= new ContractEmployee(employeeId,employeeName,workingDays,dailyRate);
         }
-        System.out.println("Employee ID: "+employeeId);
-        System.out.println("Employee Name: "+employeeName);
+        System.out.println("Employee ID: "+emp.getEmployeeId());
+        System.out.println("Employee Name: "+emp.getEmployeeName());
         System.out.printf("Salary : %.2f%n",emp.calculateSalary());
         sc.close();
     }
